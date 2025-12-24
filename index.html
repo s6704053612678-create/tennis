@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tennis Court Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>🎾 Tennis Court Booking</h1>
+            <div class="student-badge">
+                <p><strong>ผู้พัฒนา:</strong> [ชื่อ-นามสกุล ของคุณ]</p>
+                <p><strong>รหัสนักศึกษา:</strong> [รหัสของคุณ]</p>
+            </div>
+        </header>
+
+        <section class="booking-section">
+            <h2>ตารางสถานะสนามวันนี้</h2>
+            <div class="court-grid">
+                <div class="court-card" onclick="selectCourt(1)">
+                    <h3>Court 1</h3>
+                    <p class="status available">ว่าง</p>
+                </div>
+                <div class="court-card" onclick="selectCourt(2)">
+                    <h3>Court 2</h3>
+                    <p class="status busy">ไม่ว่าง</p>
+                </div>
+                <div class="court-card" onclick="selectCourt(3)">
+                    <h3>Court 3</h3>
+                    <p class="status available">ว่าง</p>
+                </div>
+                <div class="court-card" onclick="selectCourt(4)">
+                    <h3>Court 4</h3>
+                    <p class="status available">ว่าง</p>
+                </div>
+            </div>
+            
+            <div id="selection-msg">กรุณาเลือกสนามที่ต้องการจอง</div>
+            <button id="bookBtn" disabled>ยืนยันการจองสนาม</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
